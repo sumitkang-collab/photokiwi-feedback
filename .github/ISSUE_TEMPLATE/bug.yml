@@ -1,0 +1,56 @@
+name: Something is broken
+description: Tell us what went wrong.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping. **Everything here is public:** please do not attach private photos or documents. You can write in any language."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      placeholder: |
+        1. Open a photo
+        2. Choose ...
+        3. ...
+    validations: { required: true }
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options: [Every time, Sometimes, Only once]
+    validations: { required: true }
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options: [Windows computer, Mac, Linux computer, Chromebook, iPhone, iPad, Android phone, Android tablet, Other]
+    validations: { required: true }
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options: [Chrome, Edge, Firefox, Safari, Samsung Internet, Other]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: The browser's version, and Photokiwi's if you can see it.
+  - type: input
+    id: file
+    attributes:
+      label: The file
+      description: Its kind and size, if a file is involved. Please do not attach it if it is private.
+      placeholder: PSD, 6000 x 4000 pixels, 120 MB
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshot or error message

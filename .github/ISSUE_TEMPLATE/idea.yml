@@ -1,0 +1,20 @@
+name: An idea
+description: Tell us what you would like Photokiwi to do.
+title: "[Idea] "
+labels: [idea]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What are you trying to do?
+      description: The job itself helps us more than the name of a tool.
+    validations: { required: true }
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+    validations: { required: true }
